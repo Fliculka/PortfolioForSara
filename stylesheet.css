@@ -208,12 +208,28 @@ html {
 #portfolioimg {
     max-width: 260px;
 }
+#projectimg {
+    max-width: 450px;
+}
 .portfolio {
+    color: #762e3f;
     padding: 1em;
     max-width: 280px;
     max-height: 700px;
     background-color: #E8DDDD;
     text-align: center;
+}
+.project {
+    color: #762e3f;
+    padding: 1em;
+    max-width: 470px;
+    max-height: 700px;
+    background-color: #E8DDDD;
+    text-align: center;
+}
+.projectLink {
+    text-decoration: none;
+    color: #823647;
 }
 .portfolioNoText {
     padding: 1em;
@@ -483,8 +499,23 @@ html {
     overflow-y: auto;
     overflow-x: hidden;
 }
+#projectsmain {
+    padding: 1em;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 1.5em;
+    overflow: scroll;
+    flex-wrap: wrap;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+}
 #portfolioimg {
     max-width: 260px;
+}
+#projectsimg {
+    max-width: 400px;
 }
 .portfolio {
     padding: 1em;
