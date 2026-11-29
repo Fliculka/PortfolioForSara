@@ -85,6 +85,7 @@ I wasn't told what she wants in there, so it's kinda similar to the portfolio se
 ## ART
 
 The art on the site (the purple haired girl) is my friends oc from a book she's writing, and it will represent her untill something better pops out, so I made that art to be there for the time's being. The photo in the projects + portfolio sections is a photo I borrowed from Unsplash to act as a placeholder Credits: https://unsplash.com/photos/river-in-yosemite-valley-at-low-light-NRQV-hBF10M (its f2u for personal / non comercial purposes)
+
 ---
 
 ## AI USAGE
