@@ -1,6 +1,6 @@
 # ANOTHER WEBSITE FOR A FRIEND YAYYY
 
-## Link:
+## Link: https://sarastranka.netlify.app/
 
 ## WHY IS THERE SO MUCH LOREM IPSUM PLACEHOLDERS?
 
