@@ -12,11 +12,13 @@ I didn't know what to do for terra, and lately, am starting to hate game dev (th
 
 I didn't know what website I wanted to make, so I asked my friend if she'd want a portfolio. She did want a portfolio. So we made a lil plan, I told her what info I need from her, she delivered and then I wen't to work. 
 I can say am definetly not good at "modern" websites... defo not at the scaling part of it -_-' it's all a bit hardcoded....
+
 ---
 ## PROCESS
 
 it.. was... hell...
 (wouldn't be so horrible if I wasn't this bad at html and css, but shhh...)
+
 ---
 ## BIGGEST ISSUES
 
@@ -43,6 +45,7 @@ I have a life (somewhat) and lots of school I DONT HAVE 16h to spare T-T
 ### SO WAS MY BIGGEST ISSUE IN THIS PROJECT.... SKILL ISSUE?
 
 yh...
+
 ---
 ## FEATURES
 
@@ -76,6 +79,7 @@ MAGAZING
 ### PROJECTS
 
 I wasn't told what she wants in there, so it's kinda similar to the portfolio sections. But the mages are bigger as I assume there will be way less projects than images, and there can be more text.
+
 ---
 
 ## ART
@@ -86,12 +90,14 @@ The art on the site (the purple haired girl) is my friends oc from a book she's 
 ## AI USAGE
 
 I almost went insane from this, so yh, AI was used SLIGHTLY. Mostly for debugging purposes tho. Often times something didn't work somewhere even tho it worked elsewhere, so I needed lil help. Tho when I asked it how it would do the scaling it plopped out some weird bull** so it wasn't too helpful. AI defo had a field trip with me just writing class names / id's wrong x'd
+
 ---
 
 ## DOES IT FIT TERRA'S THEME?
 
 no.. straight up no.
 Maybe one day (week) i'll get around to actually completing a theme T-T
+
 ---
 
 ### Brought to you by:
