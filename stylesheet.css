@@ -231,6 +231,9 @@ html {
     text-decoration: none;
     color: #823647;
 }
+.projectLink:hover {
+    animation: fa-jello 1.5s;
+}
 .portfolioNoText {
     padding: 1em;
     max-width: 280px;
@@ -511,6 +514,22 @@ html {
     overflow-y: auto;
     overflow-x: hidden;
 }
+.project {
+    color: #762e3f;
+    padding: 1em;
+    max-width: 470px;
+    max-height: 700px;
+    background-color: #E8DDDD;
+    text-align: center;
+}
+.projectLink {
+    text-decoration: none;
+    color: #823647;
+}
+a:hover {
+    animation: fa-jello 1.5s;
+}
+
 #portfolioimg {
     max-width: 260px;
 }
